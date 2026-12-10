@@ -1,9 +1,0 @@
-- title: CoSpar
-  subtitle: Dynamic inference by integrating state and lineage information
-  group: featured
-  image: images/paper_image/cospar.png
-  link: https://cospar.readthedocs.io/en/latest/
-  description: CoSpar is a toolkit for dynamic inference from lineage-traced single cells. The methods are based on [Wang et al. Nat. Biotech. (2022)](https://www.nature.com/articles/s41587-022-01209-1).
-  repo: https://github.com/AllonKleinLab/cospar
-  tags:
-    - software
